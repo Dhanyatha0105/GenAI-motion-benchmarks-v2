@@ -1,0 +1,13 @@
+torch
+torchvision
+gymnasium
+numpy
+scipy
+opencv-python
+pillow
+kornia
+matplotlib
+ftfy
+regex
+tqdm
+pandas
