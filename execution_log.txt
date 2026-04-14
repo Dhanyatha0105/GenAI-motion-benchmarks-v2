@@ -1,0 +1,13 @@
+--- ASCI Project 2306: Full System Execution ---
+
+[1/3] Running VLM Interrogation...
+✅ Heatmap generated and saved to results/heatmaps/
+
+[2/3] Validating DRL Reward Wrapper...
+✅ DRL Reward Signal verified: 1.1134
+
+[3/3] Running Human-AI Alignment Engine...
+Alignment Report:
+Spearman Rho: 1.0000 (p=0.0000)
+VLM demonstrates statistically significant alignment with human judgment.
+✅ Statistical validation complete.
